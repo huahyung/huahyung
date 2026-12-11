@@ -2,10 +2,6 @@
 
 
 
-- 📫 How to reach me:
-        tg: https://web.telegram.org/a/#-1001968713298</br>
-        email: glusenkovika38@gmail.com
-
 
   
 
